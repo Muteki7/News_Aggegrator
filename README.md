@@ -2,7 +2,7 @@
 
 A full-stack news app where users pick the topics they care about and get a personalised feed.
 
-> Originally built during a company role. Cleaned up, secured and tested in December 2026.
+> Originally built during a company role.
 
 ![A personalised news feed](docs/screenshots/feed.png)
 
