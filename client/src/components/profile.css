@@ -1,0 +1,39 @@
+.profile {
+  margin-top: 25px;
+}
+
+.profile label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.profile input {
+  padding: 5px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.profile button {
+  margin-bottom: 10px;
+  margin-left: 2px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: rgba(72, 209, 255, 0.84);
+}
+
+.profile .add-genre-button {
+  background-color: rgb(184, 255, 193);
+  color: black;
+  padding: 6px;
+}
+
+.profile .add-button {
+  background-color: green;
+  padding: 5px;
+}
+
+.genre-dropdown {
+  margin: 10px;
+  padding: 5px;
+}

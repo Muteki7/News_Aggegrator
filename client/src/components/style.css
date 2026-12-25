@@ -1,0 +1,25 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #f8f9fa;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #343a40;
+  text-decoration: none;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #343a40;
+}
+
+.hedlink {
+  color: white;
+  text-decoration: none;
+}
